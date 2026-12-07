@@ -1,0 +1,27 @@
+============================================================
+EDA REPORT — SYNTHETIC DATA
+File: d:\student placement system2\data\synthetic\synthetic_placement_data.csv
+============================================================
+Raw rows      : 215
+Clean rows    : 215
+
+TARGET DISTRIBUTION:
+  Placed      :  147 (68.4%)
+  Not Placed  :   68 (31.6%)
+
+NUMERICAL FEATURE STATS (median):
+  ssc_p       : Placed=68.8, Not Placed=63.6, Diff=+5.2
+  hsc_p       : Placed=70.7, Not Placed=58.4, Diff=+12.3
+  degree_p    : Placed=69.0, Not Placed=63.2, Diff=+5.8
+  etest_p     : Placed=73.0, Not Placed=68.5, Diff=+4.5
+  mba_p       : Placed=68.2, Not Placed=65.1, Diff=+3.1
+
+CHARTS SAVED:
+  D:\student placement system2\data\processed\eda_charts\01_class_distribution.png
+  D:\student placement system2\data\processed\eda_charts\02_numerical_boxplots.png
+  D:\student placement system2\data\processed\eda_charts\03_categorical_placement_rate.png
+  D:\student placement system2\data\processed\eda_charts\04_correlation_heatmap.png
+
+WARNING: This EDA was run on SYNTHETIC (artificially generated) data.
+Results do NOT reflect real student placement patterns.
+Replace with the Kaggle Campus Recruitment dataset for real insights.

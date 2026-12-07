@@ -1,0 +1,281 @@
+{
+  "pipeline_name": "SVM_v20261025_174829_SYNTHETIC",
+  "model_name": "SVM",
+  "model_version": "SVM_v20261025_174829_SYNTHETIC",
+  "algorithm": "SVC",
+  "data_label": "SYNTHETIC",
+  "data_source": "SYNTHETIC",
+  "dataset_path": "D:\\student placement system2\\data\\synthetic\\synthetic_placement_data.csv",
+  "dataset_fingerprint": "86eaedebf09e98211e1a7ab67e0988084995e7afd19b7980cf99f36e1d606f73",
+  "dataset_rows": 215,
+  "trained_at": "20261025_174829",
+  "train_rows": 172,
+  "test_rows": 43,
+  "cv_folds": 5,
+  "feature_names": [
+    "ssc_p",
+    "hsc_p",
+    "degree_p",
+    "etest_p",
+    "mba_p",
+    "gender_F",
+    "gender_M",
+    "ssc_b_Central",
+    "ssc_b_Others",
+    "hsc_b_Central",
+    "hsc_b_Others",
+    "hsc_s_Arts",
+    "hsc_s_Commerce",
+    "hsc_s_Science",
+    "degree_t_Comm&Mgmt",
+    "degree_t_Others",
+    "degree_t_Sci&Tech",
+    "workex_No",
+    "workex_Yes",
+    "specialisation_Mkt&Fin",
+    "specialisation_Mkt&HR"
+  ],
+  "raw_features": [
+    "ssc_p",
+    "hsc_p",
+    "degree_p",
+    "etest_p",
+    "mba_p",
+    "gender",
+    "ssc_b",
+    "hsc_b",
+    "hsc_s",
+    "degree_t",
+    "workex",
+    "specialisation"
+  ],
+  "decision_threshold": 0.2,
+  "brier_score": 0.2017,
+  "train_metrics": {
+    "accuracy": 0.7791,
+    "precision": 0.7564,
+    "precision_macro": 0.8782,
+    "recall": 1.0,
+    "recall_macro": 0.6481,
+    "f1_score": 0.8613,
+    "f1_macro": 0.6592,
+    "roc_auc": 0.9689,
+    "pr_auc": 0.9869,
+    "brier_score": 0.1818,
+    "confusion_matrix": [
+      [
+        16,
+        38
+      ],
+      [
+        0,
+        118
+      ]
+    ]
+  },
+  "validation_metrics": {
+    "accuracy": 0.6802,
+    "precision": 0.6864,
+    "precision_macro": 0.5099,
+    "recall": 0.9831,
+    "recall_macro": 0.5008,
+    "f1_score": 0.8084,
+    "f1_macro": 0.4217,
+    "roc_auc": 0.5871,
+    "pr_auc": 0.7413,
+    "brier_score": 0.2133,
+    "confusion_matrix": [
+      [
+        1,
+        53
+      ],
+      [
+        2,
+        116
+      ]
+    ],
+    "cv_f1_mean": 0.8082,
+    "cv_f1_std": 0.005,
+    "cv_roc_auc_mean": 0.6098,
+    "cv_accuracy_mean": 0.6802,
+    "train_f1_mean": 0.8716,
+    "optimal_threshold": 0.2,
+    "optimal_threshold_f1": 0.8138
+  },
+  "test_metrics": {
+    "accuracy": 0.6744,
+    "precision": 0.6744,
+    "precision_macro": 0.3372,
+    "recall": 1.0,
+    "recall_macro": 0.5,
+    "f1_score": 0.8056,
+    "f1_macro": 0.4028,
+    "roc_auc": 0.7833,
+    "pr_auc": 0.8323,
+    "brier_score": 0.2017,
+    "confusion_matrix": [
+      [
+        0,
+        14
+      ],
+      [
+        0,
+        29
+      ]
+    ],
+    "f1_at_optimal_threshold": 0.8056,
+    "decision_threshold": 0.2
+  },
+  "all_candidate_evaluations": {
+    "LogisticRegression": {
+      "accuracy": 0.6453,
+      "precision": 0.705,
+      "precision_macro": 0.5495,
+      "recall": 0.8305,
+      "recall_macro": 0.5356,
+      "f1_score": 0.7626,
+      "f1_macro": 0.5307,
+      "roc_auc": 0.6314,
+      "pr_auc": 0.7727,
+      "brier_score": 0.2209,
+      "confusion_matrix": [
+        [
+          13,
+          41
+        ],
+        [
+          20,
+          98
+        ]
+      ],
+      "cv_f1_mean": 0.7609,
+      "cv_f1_std": 0.052,
+      "cv_roc_auc_mean": 0.645,
+      "cv_accuracy_mean": 0.6459,
+      "train_f1_mean": 0.8322,
+      "optimal_threshold": 0.35,
+      "optimal_threshold_f1": 0.81
+    },
+    "DecisionTree": {
+      "accuracy": 0.6686,
+      "precision": 0.7364,
+      "precision_macro": 0.6008,
+      "recall": 0.8051,
+      "recall_macro": 0.5877,
+      "f1_score": 0.7692,
+      "f1_macro": 0.5908,
+      "roc_auc": 0.6005,
+      "pr_auc": 0.7445,
+      "brier_score": 0.2938,
+      "confusion_matrix": [
+        [
+          20,
+          34
+        ],
+        [
+          23,
+          95
+        ]
+      ],
+      "cv_f1_mean": 0.7683,
+      "cv_f1_std": 0.0385,
+      "cv_roc_auc_mean": 0.6079,
+      "cv_accuracy_mean": 0.6691,
+      "train_f1_mean": 0.9035,
+      "optimal_threshold": 0.2,
+      "optimal_threshold_f1": 0.7734
+    },
+    "RandomForest": {
+      "accuracy": 0.6919,
+      "precision": 0.7097,
+      "precision_macro": 0.6195,
+      "recall": 0.9322,
+      "recall_macro": 0.5494,
+      "f1_score": 0.8059,
+      "f1_macro": 0.5297,
+      "roc_auc": 0.6861,
+      "pr_auc": 0.8162,
+      "brier_score": 0.1966,
+      "confusion_matrix": [
+        [
+          9,
+          45
+        ],
+        [
+          8,
+          110
+        ]
+      ],
+      "cv_f1_mean": 0.8055,
+      "cv_f1_std": 0.0128,
+      "cv_roc_auc_mean": 0.6905,
+      "cv_accuracy_mean": 0.6918,
+      "train_f1_mean": 0.9793,
+      "optimal_threshold": 0.55,
+      "optimal_threshold_f1": 0.8171
+    },
+    "XGBoost": {
+      "accuracy": 0.6279,
+      "precision": 0.6901,
+      "precision_macro": 0.5117,
+      "recall": 0.8305,
+      "recall_macro": 0.5078,
+      "f1_score": 0.7538,
+      "f1_macro": 0.496,
+      "roc_auc": 0.6529,
+      "pr_auc": 0.8241,
+      "brier_score": 0.2302,
+      "confusion_matrix": [
+        [
+          10,
+          44
+        ],
+        [
+          20,
+          98
+        ]
+      ],
+      "cv_f1_mean": 0.7536,
+      "cv_f1_std": 0.0299,
+      "cv_roc_auc_mean": 0.6623,
+      "cv_accuracy_mean": 0.6281,
+      "train_f1_mean": 1.0,
+      "optimal_threshold": 0.2,
+      "optimal_threshold_f1": 0.8099
+    },
+    "SVM": {
+      "accuracy": 0.6802,
+      "precision": 0.6864,
+      "precision_macro": 0.5099,
+      "recall": 0.9831,
+      "recall_macro": 0.5008,
+      "f1_score": 0.8084,
+      "f1_macro": 0.4217,
+      "roc_auc": 0.5871,
+      "pr_auc": 0.7413,
+      "brier_score": 0.2133,
+      "confusion_matrix": [
+        [
+          1,
+          53
+        ],
+        [
+          2,
+          116
+        ]
+      ],
+      "cv_f1_mean": 0.8082,
+      "cv_f1_std": 0.005,
+      "cv_roc_auc_mean": 0.6098,
+      "cv_accuracy_mean": 0.6802,
+      "train_f1_mean": 0.8716,
+      "optimal_threshold": 0.2,
+      "optimal_threshold_f1": 0.8138
+    }
+  },
+  "dependency_versions": {
+    "scikit-learn": "1.6.0",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3"
+  }
+}

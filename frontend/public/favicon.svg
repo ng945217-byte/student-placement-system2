@@ -1,0 +1,28 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cpNavyGrad" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#0f172a" />
+      <stop offset="60%" stopColor="#1e293b" />
+      <stop offset="100%" stopColor="#1e3a8a" />
+    </linearGradient>
+    <linearGradient id="cpArrowGrad" x1="16" y1="36" x2="32" y2="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#2563eb" />
+      <stop offset="50%" stopColor="#3b82f6" />
+      <stop offset="100%" stopColor="#60a5fa" />
+    </linearGradient>
+    <linearGradient id="cpGoldAccent" x1="8" y1="14" x2="40" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stopColor="#38bdf8" />
+      <stop offset="100%" stopColor="#818cf8" />
+    </linearGradient>
+  </defs>
+  <rect x="2.5" y="2.5" width="43" height="43" rx="12" fill="url(#cpNavyGrad)" stroke="#334155" stroke-width="1.2" />
+  <rect x="4" y="4" width="40" height="40" rx="10.5" fill="none" stroke="rgba(255, 255, 255, 0.08)" stroke-width="1" />
+  <path d="M24 8.5L39 15.5L24 22.5L9 15.5L24 8.5Z" fill="#f8fafc" />
+  <path d="M14 18V23.5C14 26.5 18.5 28.5 24 28.5C29.5 28.5 34 26.5 34 23.5V18L24 22.5L14 18Z" fill="#cbd5e1" opacity="0.9" />
+  <path d="M34 16.5V25.5" stroke="url(#cpGoldAccent)" stroke-width="1.8" stroke-linecap="round" />
+  <circle cx="34" cy="26" r="1.5" fill="#38bdf8" />
+  <rect x="12" y="26" width="24" height="13.5" rx="3" fill="#0f172a" stroke="#3b82f6" stroke-width="1.2" />
+  <path d="M20 26V23C20 21.8954 20.8954 21 22 21H26C27.1046 21 28 21.8954 28 23V26" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" fill="none" />
+  <path d="M24 13L29 18H25.5V33H22.5V18H19L24 13Z" fill="url(#cpArrowGrad)" />
+  <circle cx="24" cy="11.5" r="1.2" fill="#ffffff" />
+</svg>

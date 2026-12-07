@@ -1,0 +1,82 @@
+{
+  "model_name": "SVM",
+  "model_version": "SVM_v20261025_150501_REAL",
+  "data_label": "REAL",
+  "dataset_path": "D:\\student placement system2\\data\\raw\\Placement_Data_Full_Class.csv",
+  "trained_at": "20261025_150501",
+  "train_rows": 48,
+  "test_rows": 12,
+  "cv_folds": 5,
+  "feature_names": [
+    "ssc_p",
+    "hsc_p",
+    "degree_p",
+    "etest_p",
+    "mba_p",
+    "gender_F",
+    "gender_M",
+    "ssc_b_Central",
+    "ssc_b_Others",
+    "hsc_b_Central",
+    "hsc_b_Others",
+    "hsc_s_Arts",
+    "hsc_s_Commerce",
+    "hsc_s_Science",
+    "degree_t_Comm&Mgmt",
+    "degree_t_Others",
+    "degree_t_Sci&Tech",
+    "workex_No",
+    "workex_Yes",
+    "specialisation_Mkt&Fin",
+    "specialisation_Mkt&HR"
+  ],
+  "cv_results": {
+    "LogisticRegression": {
+      "cv_f1_mean": 0.7331,
+      "cv_f1_std": 0.062,
+      "cv_roc_auc_mean": 0.3619,
+      "cv_accuracy_mean": 0.5822
+    },
+    "DecisionTree": {
+      "cv_f1_mean": 0.6952,
+      "cv_f1_std": 0.12,
+      "cv_roc_auc_mean": 0.4127,
+      "cv_accuracy_mean": 0.5444
+    },
+    "RandomForest": {
+      "cv_f1_mean": 0.7847,
+      "cv_f1_std": 0.0296,
+      "cv_roc_auc_mean": 0.3619,
+      "cv_accuracy_mean": 0.6467
+    },
+    "SVM": {
+      "cv_f1_mean": 0.8291,
+      "cv_f1_std": 0.0247,
+      "cv_roc_auc_mean": 0.3825,
+      "cv_accuracy_mean": 0.7089
+    },
+    "XGBoost": {
+      "cv_f1_mean": 0.719,
+      "cv_f1_std": 0.0307,
+      "cv_roc_auc_mean": 0.3905,
+      "cv_accuracy_mean": 0.5622
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.75,
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1_score": 0.8571,
+    "roc_auc": 0.8519,
+    "confusion_matrix": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        9
+      ]
+    ]
+  }
+}
